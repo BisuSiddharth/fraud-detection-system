@@ -1,0 +1,3 @@
+gender,transactions,fraud_rate_%,fraud_caught_%,honest_blocked_%,honest_disturbed_%
+F,304886.0,0.382,91.8,0.032,0.557
+M,250833.0,0.391,97.6,0.024,0.335

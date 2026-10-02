@@ -1,0 +1,5 @@
+val_recall_target,confirm_thr,test_recall_%,women_recall_%,men_recall_%,honest_disturbed,prompts_per_card,women_honest_%,men_honest_%,gap_pts
+0.95,0.645,91.7,87.9,96.2,1394,1.51,0.308,0.184,8.3
+0.97,0.399,94.4,91.8,97.6,2529,2.74,0.557,0.335,5.8
+0.98,0.294,95.6,93.6,98.0,3389,3.67,0.748,0.447,4.4
+0.99,0.08,97.8,96.6,99.3,8529,9.23,1.792,1.235,2.7

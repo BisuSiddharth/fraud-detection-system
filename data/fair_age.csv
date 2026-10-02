@@ -1,0 +1,4 @@
+age_group,transactions,fraud_rate_%,fraud_caught_%,honest_blocked_%,honest_disturbed_%
+<25,46367.0,0.33,95.4,0.022,0.301
+25-64,418326.0,0.377,93.8,0.032,0.492
+65+,91026.0,0.456,96.1,0.011,0.375
